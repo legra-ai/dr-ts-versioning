@@ -2,7 +2,7 @@ name: GraphArch documentation
 
 on:
     schedule:
-      - cron: '9 18 * * *'
+        - cron: "9 18 * * *"
     push:
         branches: ["main"]
     pull_request:
