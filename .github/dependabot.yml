@@ -3,9 +3,9 @@ updates:
     - package-ecosystem: npm
       directory: /
       schedule:
-          interval: daily
-          time: "22:00"
-          timezone: UTC
+          interval: cron
+          cronjob: "28 14 * * *"
+          timezone: Etc/UTC
       groups:
           all-dependencies:
               patterns:
@@ -23,9 +23,9 @@ updates:
     - package-ecosystem: github-actions
       directory: /
       schedule:
-          interval: daily
-          time: "22:00"
-          timezone: UTC
+          interval: cron
+          cronjob: "28 14 * * *"
+          timezone: Etc/UTC
       groups:
           all-dependencies:
               patterns:
